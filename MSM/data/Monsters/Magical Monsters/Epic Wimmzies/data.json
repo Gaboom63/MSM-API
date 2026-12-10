@@ -1,0 +1,35 @@
+{
+  "Name": "Epic Wimmzies",
+  "Elements": [
+    "Fire",
+    "Faerie"
+  ],
+  "Islands": [
+    "faerie",
+    "nexus",
+    "mirror faerie"
+  ],
+  "Description": {
+    "name": "Epic Wimmzies",
+    "description": "The Epic Wimmzies are so chock full of capricious pep that you'd better hold on tight! A lone Wimmzy belting out an airy tune, floating up into the rafters and separated from its choral companions, is an all too common sight at birthday parties and seasonal celebrations alike. All decked out in foil-like finery and filled to the brim with noble purpose (or maybe it's just noble gases), Epic Wimmzies best keep their cloven and clawed feet firmly planted, so they can continue to spread their characteristic joy and revelry to all."
+  },
+  "Costs": {
+    "name": "Epic Wimmzies",
+    "diamond_cost": "500"
+  },
+  "Breeding Times": {
+    "Enhanced": "1d 6h 52m 30s",
+    "Enhanced_Skin": "1d 2h 45m 30s",
+    "Standard": "1d 17h 10m",
+    "Standard_Skin": "1d 13h 3m"
+  },
+  "Likes": [
+    "Fa",
+    "Flappy Flag",
+    "Odd-o-Mobile",
+    "Macho Monument"
+  ],
+  "Combinations to Breed": [
+    "Bridg-it + Boskus"
+  ]
+}

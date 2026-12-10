@@ -255,6 +255,7 @@
     "Epic Rooba": "Epic Rooba",
     "Epic Theremind": "Epic Theremind",
     "Epic TooToo": "Epic TooToo",
+    "Epic Wimmzies": "Epic Wimmzies",
     "Epic Withur": "Epic Withur",
     "Fiddlement": "Fiddlement",
     "Floot Fly": "Floot Fly",
@@ -1050,6 +1051,7 @@
       "Epic Rooba",
       "Epic Theremind",
       "Epic TooToo",
+      "Epic Wimmzies",
       "Epic Withur",
       "Fiddlement",
       "Floot Fly",
@@ -2158,6 +2160,7 @@
     "Mammott": {
       "Common": [
         "Mammott (1derland Cotton Candy).png",
+        "Mammott (Albuquirky Merch).png",
         "Mammott (Automammotton).png",
         "Mammott (Belt of Belting).png",
         "Mammott (Bill).png",
@@ -5786,6 +5789,11 @@
       "light",
       "nexus",
       "mirror light"
+    ],
+    "Epic Wimmzies": [
+      "faerie",
+      "nexus",
+      "mirror faerie"
     ],
     "Epic Withur": [
       "bone",
