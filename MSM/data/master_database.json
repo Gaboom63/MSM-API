@@ -100,6 +100,7 @@
     "Rare Piplash": "Rare Piplash",
     "Rare Reebro": "Rare Reebro",
     "Rare Sox": "Rare Sox",
+    "Rare Teeter-Tauter": "Rare Teeter-Tauter",
     "Rare Vhenshun": "Rare Vhenshun",
     "Rare Whaill": "Rare Whaill",
     "Rare Whisp": "Rare Whisp",
@@ -890,6 +891,7 @@
       "Rare Piplash",
       "Rare Reebro",
       "Rare Sox",
+      "Rare Teeter-Tauter",
       "Rare Vhenshun",
       "Rare Whaill",
       "Rare Whisp",
@@ -1426,7 +1428,10 @@
   "Costumes": {
     "Alcordion": {
       "Common": [
-        "Alcordion (ClassicAl Countenance).png"
+        "Alcordion (ClassicAl Countenance).png",
+        "Alcordion (Clubhouse Look-Al-ike).png",
+        "Alcordion (Oompah Al-pinist).png",
+        "Alcordion (Wired Function-Al).png"
       ]
     },
     "Anglow": {
@@ -1524,6 +1529,7 @@
     },
     "Bowgart": {
       "Common": [
+        "Bowgart (1derland Lutist).png",
         "Bowgart (Bowzo the Clown).png",
         "Bowgart (Jack Eloper).png",
         "Bowgart (Legacy Festival of Yay).png",
@@ -1593,6 +1599,7 @@
     },
     "Congle": {
       "Common": [
+        "Congle (1derland Cartoon).png",
         "Congle (Beat Poet).png",
         "Congle (Catch of the Day).png",
         "Congle (Chick n Chokk).png",
@@ -1980,6 +1987,7 @@
     },
     "Fwog": {
       "Common": [
+        "Fwog (1derland Bottleneck).png",
         "Fwog (All Squashed Up).png",
         "Fwog (Bunny Slippers).png",
         "Fwog (Calaca Coiffure).png",
@@ -2098,6 +2106,7 @@
     },
     "Jeeode": {
       "Common": [
+        "Jeeode (1derland Clown).png",
         "Jeeode (Arctic Armonica).png",
         "Jeeode (Darlin Garlands).png",
         "Jeeode (For Soothsayer).png",
@@ -2208,8 +2217,11 @@
     },
     "Mimic": {
       "Common": [
+        "Mimic (Clubhouse Copycat).png",
         "Mimic (Festyvalgoer).png",
-        "Mimic (In Between Evolution).png"
+        "Mimic (In Between Evolution).png",
+        "Mimic (Oompah Parrotist).png",
+        "Mimic (Wired Verbalizer).png"
       ]
     },
     "Monculus": {
@@ -2541,6 +2553,13 @@
         "Rare Rooba (Picsie Perfect).png"
       ]
     },
+    "Rare Rootitoot": {
+      "Common": [
+        "Rare Rootitoot (Clubhouse Craftwork).png",
+        "Rare Rootitoot (Oompah Reedy).png",
+        "Rare Rootitoot (Wired Soundbored).png"
+      ]
+    },
     "Rare Schmoochle": {
       "Common": [
         "Rare Schmoochle (Lover AND Fighter).png"
@@ -2668,12 +2687,15 @@
       "Common": [
         "Scups (1derland Chirper).png",
         "Scups (Aloof Leaf).png",
+        "Scups (Clubhouse Scuppet).png",
         "Scups (Nest Egg).png",
+        "Scups (Oompah Bugler).png",
         "Scups (Plans for Nigel).png",
         "Scups (Plug Lyfe).png",
         "Scups (Ruddy Rednose).png",
         "Scups (Shape of You).png",
-        "Scups (Space Ploddity).png"
+        "Scups (Space Ploddity).png",
+        "Scups (Wired Noisemaker).png"
       ]
     },
     "ShLep": {
@@ -2683,6 +2705,7 @@
     },
     "Shellbeat": {
       "Common": [
+        "Shellbeat (1derland Strong).png",
         "Shellbeat (Call of Shellthulhu).png",
         "Shellbeat (Cod Topper).png",
         "Shellbeat (Cooler Head Prevails).png",
@@ -2908,6 +2931,13 @@
         "Tweedle (Plaster of Power).png",
         "Tweedle (Rose-Colored Glasses).png",
         "Tweedle (Tuxtweedo Mask).png"
+      ]
+    },
+    "Tympa": {
+      "Common": [
+        "Tympa (Clubhouse Simuladrum).png",
+        "Tympa (Oompah Meter).png",
+        "Tympa (Wired Geardrum).png"
       ]
     },
     "Uuduk": {
@@ -5017,6 +5047,11 @@
     "Rare Sox": [
       "ethereal",
       "plasma"
+    ],
+    "Rare Teeter-Tauter": [
+      "workshop",
+      "mech",
+      "crystal"
     ],
     "Rare Vhenshun": [
       "workshop",

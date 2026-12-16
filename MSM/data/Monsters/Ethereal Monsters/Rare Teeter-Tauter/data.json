@@ -1,0 +1,40 @@
+{
+  "Name": "Rare Teeter-Tauter",
+  "Elements": [
+    "Mech",
+    "Crystal",
+    "Poison"
+  ],
+  "Islands": [
+    "workshop",
+    "mech",
+    "crystal"
+  ],
+  "Description": {
+    "name": "Rare Teeter-Tauter",
+    "description": "As instability increases, so too must the reinforcing efforts of the Rare Teeter-Tauter. Embracing their individual 'Mech'-nical enhancements, the pair has adopted significant augmentations to facilitate frantic flips and acrobatic actuations! While Tauter's furthered form frills out atop a reinforced tripod, its flourishing frond paired with the newly formed and quite dramatic iridescence of its Teeter companion call into question the potential advantages of the Rarethereal's Tuned Up vibrancy. Perhaps the Monsters are simply engaging in some high-visibility mimicry to evoke their Poison heritage for a bit of fun before their next tumbling performance."
+  },
+  "Costs": {
+    "name": "Rare Teeter-Tauter",
+    "ethereal_diamond_cost": "3900",
+    "mech_diamond_cost": "3500",
+    "dish-harmonizer_shard_cost": "6000"
+  },
+  "Breeding Times": {
+    "Standard": "1d 11h"
+  },
+  "Likes": [
+    "Teeter-Tauter",
+    "Rare Bellowfish",
+    "Rare Reebro",
+    "Rare Dragong",
+    "Rare Fung Pray",
+    "Rare Jeeode",
+    "Babayag Tower",
+    "Tree Forte Tower",
+    "Fire Bush"
+  ],
+  "Combinations to Breed": [
+    "Rare Mech Meeb + Rare Crystal Meeb + Rare Poison Meeb"
+  ]
+}
