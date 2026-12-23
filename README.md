@@ -1,13 +1,11 @@
  <h1 align="center"> LATEST UPDATE: </h1>
- <p align="center"><b>Version: 5.7.6</b></p>
+ <p align="center"><b>Version: 5.8.0</b></p>
 
-<p align="center"> <b>Added:</b> "First Verchuoso" and Epic Maulch! Happy Feast-Ember! :)</p>
+<p align="center"> <b> Added:</b> Epic Wimmzies, oh how whimsical! Happy Festival of Yool!</p>
 
 ---
 
-<p align="center"> <i>Additional Fixes: <br> * Fixed Rare/Epic Wublins that had incorrect inventories.</i></p>
-
-<p align="center"> <i>Known Issues: <br> * Although image loading has been substantially upgraded since the inital launch of this tool, some images will just fail to load even if the path is correct. This is being investagted. </i></p>
+<p align="center"> <i>Additional Fixes: <br> * Significantly upgraded image loading performance across the board! </i></p>
 
 -----
 
